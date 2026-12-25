@@ -141,7 +141,8 @@ const LandTaxForm = () => {
             Swal.fire({
                 title: 'ত্রুটি!',
                 text: 'ডাটা সেভ করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।',
-                icon: 'error'
+                icon: 'error',
+                backdrop: 'rgba(0, 0, 0, 0.18)'
             });
         } finally {
             setIsLoading(false); // লোডিং শেষ
@@ -168,7 +169,7 @@ const LandTaxForm = () => {
                 <div className="p-0"> {/* প্যাডিং কমানো হয়েছে */}
                     {!isPreview ? (
                         <div className="p-6 md:p-10">
-                            <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
+                            <form onSubmit={handleSubmit(onSubmit)} className="space-y-6 [&_input]:text-gray-900">
                                 
                                 {/* ১. সাধারণ তথ্য */}
                                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 border-b pb-6 border-dashed border-gray-400">
